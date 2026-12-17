@@ -28,9 +28,9 @@ Uncertainty: what happens next after the first part of the game?
 
 [Ren'Py Site](https://www.renpy.org) 
 
-**MTEC 3501 Semester:**
+**MTEC 3501 Semester: Fall 2026**
 
-**Instructor:**
+**Instructor: David Smith**
 
 ---
 
@@ -115,10 +115,9 @@ See [`docs/README-labels.md`](docs/README-labels.md) for a recommended label tax
 
 This repository is intentionally light on placeholder content. Its folder structure is meant to teach organization by making the project's architecture legible. You may evolve this structure as your project develops — if you significantly change it, please update this README to describe the new structure. 
 
-[Coggle Map](https://coggle.it/diagram/aqw6YtEy4UHB5F1w/t/-/uNIINwLX1sxu3I1DmUf2awS-xudqzq8L_xIzv6ZJoFQ)
+Beginning Stages:
+- [Coggle Map](https://coggle.it/diagram/aqw6YtEy4UHB5F1w/t/-/uNIINwLX1sxu3I1DmUf2awS-xudqzq8L_xIzv6ZJoFQ) (Early brainstorming)
 
-[Speculative Proposal](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/01_speculation/Speculative%20Proposal)
-
-[Research Markdown](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/02_research/Research%20Markdown)
+- [Speculative Proposal](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/01_speculation/Speculative%20Proposal) (What ifs for suggestions for the game)
 
 [Zotero Collection](https://www.zotero.org/groups/5864194/mtec-/collections/9PHJTA74/collection)
