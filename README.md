@@ -118,6 +118,6 @@ This repository is intentionally light on placeholder content. Its folder struct
 Beginning Stages:
 - [Coggle Map](https://coggle.it/diagram/aqw6YtEy4UHB5F1w/t/-/uNIINwLX1sxu3I1DmUf2awS-xudqzq8L_xIzv6ZJoFQ) (Early brainstorming)
 
-- [Speculative Proposal](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/01_speculation/Speculative%20Proposal) (What ifs for suggestions for the game)
+- [Speculative Proposal](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/01_speculation/Speculative%20Proposal) (What ifs suggestions for the game)
 
 [Zotero Collection](https://www.zotero.org/groups/5864194/mtec-/collections/9PHJTA74/collection)
