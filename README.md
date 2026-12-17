@@ -120,4 +120,16 @@ Beginning Stages:
 
 - [Speculative Proposal](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/01_speculation/Speculative%20Proposal) (What ifs suggestions for the game)
 
+- [Individual Brainstorming](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/01_speculation/Individual%20Brainstorming) (More brainstorming)
+
+- [Miracle Questions List](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/01_speculation/Miracle%20Questions%20List) (Acknowledging unknowns)
+
+Middle Stages:
+- [Extracting Inspiration For Story of Game](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/03_design/Extracting%20Inspiration%20For%20Story%20of%20Game)
+
+- [Script](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/04_production/Script)
+
+Final Stages:
+- [Play Test](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/06_assessment/Play%20Test)
+
 [Zotero Collection](https://www.zotero.org/groups/5864194/mtec-/collections/9PHJTA74/collection)
