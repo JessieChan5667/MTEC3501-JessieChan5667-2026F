@@ -1,0 +1,370 @@
+init python:
+    preferences.text_cps = 30
+
+default gender = "they"
+default p_he = "they"
+default p_his = "their"
+
+default player_name = ""
+
+define p = Character("[player_name]")
+define f = Character("Firefly")
+define g = Character("Guinaifen")
+define s = Character("Sushang")
+define h = Character("Huohuo")
+define a = Character("Alley")
+define girls = Character("Guinaifen, Sushang & Huohuo")
+
+image Firefly gentle = "Firefly gentle.png"
+
+image Guinaifen surprised = "Guinaifen surprised.png"
+image Guinaifen gentle = "Guinaifen gentle.png"
+image Guinaifen confused = "Guinaifen confused.png"
+image Guinaifen grumpy = "Guinaifen grumpy.png"
+image Guinaifen relaxed = "Guinaifen relaxed.png"
+
+image Sushang surprised = "Sushang surprised.png"
+image Sushang confused = "Sushang confused.png"
+image Sushang gentle = "Sushang gentle.png"
+image Sushang grumpy = "Sushang grumpy.png"
+
+image Huohuo = "Huohuo.png"
+
+transform sepia:
+    matrixcolor SepiaMatrix()
+
+label start:
+    stop music
+
+menu:
+    
+    "Select your character:"
+
+    "{image=images/Caelus.png}":
+        $ gender = "male"
+        $ p_he = "he"
+        $ p_his = "his"
+
+    "{image=images/Stelle.png}":
+        $ gender = "female"
+        $ p_he = "she"
+        $ p_his = "her"
+
+$ player_name = renpy.input("What is your name?")
+
+$ player_name = player_name.strip()
+
+if player_name == "":
+    $ player_name = "Trailblazer"
+
+scene astral express
+
+play sound "audio/phone.mp3"
+play music "audio/timeline.mp3"
+
+"Your phone rings."
+
+"As you pick up the phone, you see an unknown caller."
+
+f "Hello [player_name], it's me. Firefly. I need to meet with you for a bit."
+
+f "Can you go to the Planet of Festivities?"
+
+menu:
+    "How did you get my number?":
+        f "Silver Wolf gave it to me."
+        f "I'll see you there."
+    "Ok. I'll be there.":
+        f "Good! See you there."
+
+"You turn off the phone and make your way to Penacony."
+
+scene black with fade
+
+"You already know through previous encounters that Firefly can only move in the Dreamscape."
+
+"So, most likely, Firefly intends for you to go to the world of dreams."
+
+scene hotel lobby with fade
+
+play music "audio/hotel.mp3"
+
+"You arrive at The Reverie Hotel."
+
+"The receptionist instantly recognizes you and gives you a kind smile."
+
+a "Ah! You're [player_name] from the Astral Express. Welcome back to Penacony! How may I help you today?"
+
+menu:
+    "I'd like a room, please.":
+        a "Certainly. Let me get you checked in. Wait just one moment."
+    "I'd like to check in, but I don't have a reservation. Is that ok?":
+        a "Certainly. Let me get you checked in. Wait just one moment."
+
+"The receptionist fiddles with a computer. After a couple of moments, she turns to you and smiles again."
+
+a "We have a room in the VIP Lounge available. Would you like to stay there?"
+
+"You nod. The receptionist checks you into the system and you are escorted to your room."
+
+scene hotel room with fade
+
+"It's the same room that you stayed in previously. Odd."
+
+"But, there's no time to waste! It's time to enter the Dreamscape."
+
+stop music
+
+scene black with fade
+
+"You close your eyes and enter the world of dreams, wondering what Firefly intends on doing when you meet her."
+
+"..."
+
+scene golden hour with fade
+
+play music "audio/dreamscape.mp3"
+
+"Your eyes flutter open. You find yourself smack in the middle of the Golden Hour."
+
+"Firefly is nowhere to be seen. You decide to look for her."
+
+scene sweet corner with fade
+
+"In the midst of your search, you spot a familiar face. Three familiar faces."
+
+"One of them is scarfing down Golden Honeycakes. The second one is enthusiastically talking to here phone and the third one is silently sipping on some SoulGlad."
+
+"You approach the three girls."
+
+menu:
+    "What are you doing here?":
+        "They turn around."
+    "Hello Little Gui, Sushang and Huohuo!":
+        "They turn around."
+
+play music "audio/happy.mp3"
+show Sushang surprised at left
+show Guinaifen surprised at center
+show Huohuo at right
+with dissolve
+girls "[player_name]!"
+
+hide Sushang
+hide Huohuo
+show Guinaifen gentle with dissolve
+"Guinaifen smirks and puts an arm around your shoulder."
+
+"Hey there, [player_name]! Never thought I'd see you here!"
+
+"We're doing a ghost hunting livestream right here in Penacony!"
+
+menu:
+    "A ghost hunting livestream?":
+        g "That's right! A ghost hunting livestream!"
+    "Why are there ghosts in the Dreamscape?":
+        g "Dunno. But!"
+
+g "Apparently, there have been rumors that a ghastly looking figure has been spotted all around Penacony."
+
+show Guinaifen confused with dissolve
+g "It just wanders around. Never staying in the same place."
+
+show Guinaifen gentle with dissolve
+g "We're trying to locate it and capture it on camera!"
+
+hide Guinaifen
+show Sushang confused with dissolve
+s "We've been looking for hours, but we still haven't found a thing."
+
+"Sushang slumps onto the table after finishing her last honeycake."
+
+hide Sushang
+show Huohuo with dissolve
+"Huohuo ponders."
+
+h "Maybe [player_name] could help us?"
+
+show Sushang grumpy at left
+show Guinaifen grumpy at center
+show Huohuo at right
+with dissolve
+"The three girls look at you with pleading eyes."
+
+hide Guinaifen
+hide Huohuo
+
+show Sushang grumpy at center
+with dissolve
+s "Please help us."
+
+hide Sushang
+show Huohuo with dissolve
+h "Please."
+
+hide Huohuo
+show Guinaifen grumpy with dissolve
+g "Our ghost hunting squad has finally been reunited! It must be destiny!"
+
+hide Guinaifen
+"You sigh. It doesn't look like you can argue against them."
+
+"So, in the end you give a gesture of approval."
+
+show Sushang gentle at left
+show Guinaifen gentle at center
+show Huohuo at right
+with dissolve
+"The girls giggle gleefully and drag you away. Guinaifen clings on to your right hand, while Sushang clings to your left. Huohuo simply paces behind you."
+
+hide Sushang
+hide Huohuo
+show Guinaifen relaxed with dissolve
+g "So! What's the creepiest, scariest place in all of Penacony? Some place where a ghost might show up!"
+
+stop music
+
+play music "audio/dreamscape.mp3"
+
+hide Guinaifen
+"You think to yourself. One area does come to mind."
+
+"It's the Dreamflux Reef. The only way to enter there is to be killed by Dormancy."
+
+"People who die in the Dreamscape don't die for real. They fall into the reef."
+
+"You recall that Siobhan had recently adopted the memetic entity and dubbed it 'Sleepie.'"
+
+"You tell the girls about Dreamflux Reef and explain the whole situation."
+
+show Sushang surprised with dissolve
+s "Ah. Sounds spooky."
+
+hide Sushang
+show Huohuo with dissolve
+h "I know we won't die for real, but I'm scared."
+
+hide Huohuo
+show Guinaifen confused with dissolve
+g "Hmm."
+
+"Guinaifen ponders to herself. She looks at her phone and grins."
+
+show Guinaifen gentle with dissolve
+g "Viewers! What do you think? I'll open up a poll and you'll vote to see what happens next!"
+
+hide Guinaifen
+"You peer over Guinaifen's shoulder and directly into her phone."
+
+"The comments are pouring in."
+
+"A portion of the commenters are concerned for Guinaifen's safety and are encouraging her to back down."
+
+"The rest are very enthusiastic and gung-ho about it. They're cheering for Guinaifen and her crew to be brave."
+
+"You decide to give your own input."
+
+menu:
+    "Don't die":
+        "Don't do it."
+
+        "The words come out from your mouth."
+
+        show Sushang surprised at left
+        show Guinaifen surprised at center
+        show Huohuo at right
+        with dissolve
+        "Guinaifen, Sushang and Huohuo look at you."
+
+        hide Sushang
+        hide Guinaifen
+        hide Huohuo
+        "Don't do it."
+
+        "You say it again."
+
+        show Guinaifen surprised with dissolve
+        g "But, we won't really die though."
+
+        hide Guinaifen
+        "Even so, dying is painful. It's not worth going through it just for some publicity."
+
+        "That's what you tell them."
+
+        camera at sepia
+        scene firefly stabbed with fade
+        "You recollect from your first visit to Penacony. An image of a girl getting stabbed stains your eyes."
+
+        "You remember what she told you. The pain. The pain of being stabbed to death."
+
+        camera
+
+        scene sweet corner with fade
+        show Guinaifen surprised with dissolve
+        "Guinaifen looks at her phone and gasps."
+
+        stop music
+
+        hide Guinaifen
+        "The results are in."
+
+        "Fifty-two percent of the voters chose no."
+
+        show Guinaifen confused with dissolve
+        g "Hah. There goes that plan."
+
+        play music "audio/happy.mp3"
+        show Guinaifen relaxed with dissolve
+        g "So, is there anywhere else in Penacony where a ghost might show up?"
+
+        hide Guinaifen
+        "You smile. There's no stopping Little Gui."
+
+        "You recall your initial encounter with Firefly during your first visit to Penacony."
+
+        camera at sepia
+        scene golden hour with fade
+        show Firefly gentle with dissolve
+        f "I-I'd be happy to show you around!"
+
+        f "If you don't mind, I can show you all the exciting things around here!"
+
+        f "Over here!"
+
+        camera
+
+        hide Firefly
+
+        scene sweet corner with fade
+        show Sushang gentle at left
+        show Guinaifen gentle at center
+        show Huohuo at right
+        with dissolve
+        "With Sushang and Guinaifen still holding your two hands and Huohuo trailing behind you, you take the three of them on a tour of Penacony."
+    "Die":
+        stop music
+        play music "audio/happy.mp3"
+        "We should do it."
+
+        "You say that to the chat encouragingly."
+
+        show Guinaifen grumpy with dissolve
+        g "Hey! No backseating!"
+
+        hide Guinaifen
+        "The results are in."
+
+        "Fifty-two percent say yes."
+
+        show Sushang gentle at left
+        show Guinaifen gentle at center
+        show Huohuo at right
+        with dissolve
+        "Huohuo whimpers while Sushang and Guinaifen dance around excitedly."
+
+        "Sushang and Guinaifen proceed to run and drag you to Dreamjolt Hostelry while Huohuo barely keeps up."
+
+scene black
+centered "To be continued..."
+
+return
