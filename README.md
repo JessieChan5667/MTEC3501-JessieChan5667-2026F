@@ -16,17 +16,17 @@ The class repository contains course materials, assignments, shared activities, 
 
 Github username: JessieChan5667
 
-**Project Title: VR Experience**
+**Project Title: A Trail Across the Stars**
 
-**Current Project Description: a Honkai Star Rail fangame where you go on a date with Firefly and investigate the mysterious ghost sightings in Xianzhou**
+**Current Project Description: a Honkai Star Rail fangame where you investigate the mysterious ghost sightings in Penacony with Guinaifen, Sushang and Huohuo**
 
-Project Type: game
+Project Type: visual novel
 
-Project Origin: Unity engine/RPG Maker
+Project Origin: Ren'Py
 
-Uncertainty: what platform is the game going to be on?
+Uncertainty: what happens next after the first part of the game?
 
-[Unity Features](https://unity.com/features/ai)
+[Ren'Py Site](https://www.renpy.org) 
 
 **MTEC 3501 Semester:**
 
