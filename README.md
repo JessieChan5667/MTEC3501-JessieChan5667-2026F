@@ -136,7 +136,8 @@ Final Stages:
 
 [Zotero Collection](https://www.zotero.org/groups/5864194/mtec-/collections/9PHJTA74/collection)
 
-[Game Demo Download](https://drive.google.com/file/d/1FOJxwtycamicjOQL1DPHEKvFL7Z4OmWs/view?usp=share_link)
+[Game Demo Download (Mac)](https://drive.google.com/file/d/1FOJxwtycamicjOQL1DPHEKvFL7Z4OmWs/view?usp=share_link)
 
+[Game Demo Download (Windows/Linux)](https://drive.google.com/file/d/1Unx4JNIx_bw-Rj5l_GnSdK_jhNInmnW7/view?usp=share_link)
 
 
