@@ -132,4 +132,11 @@ Middle Stages:
 Final Stages:
 - [Play Test](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/docs/06_assessment/Play%20Test)
 
+- [Python Game Script](https://github.com/JessieChan5667/MTEC3501-JessieChan5667-2026F/blob/main/prototype/Python%20Game%20Script)
+
 [Zotero Collection](https://www.zotero.org/groups/5864194/mtec-/collections/9PHJTA74/collection)
+
+[Game Demo Download](https://drive.google.com/file/d/1FOJxwtycamicjOQL1DPHEKvFL7Z4OmWs/view?usp=share_link)
+
+
+
